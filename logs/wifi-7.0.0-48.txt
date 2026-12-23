@@ -1,0 +1,41 @@
+# MacBookPro11,4, Ubuntu 26.04, kernel 7.0.0-48: first 40 Wi-Fi related lines
+[    0.995095] kernel: Linux version 7.0.0-48-generic (buildd@lcy02-amd64-070) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 (Ubuntu 7.0.0-48.48-generic 7.0.14)
+[    0.995506] kernel: DMI: Apple Inc. MacBookPro11,4/Mac-06F11FD93F0323C5, BIOS 489.0.0.0.0 10/07/2023
+[    1.017875] kernel: pci 0000:03:00.0: [14e4:43ba] type 00 class 0x028000 PCIe Endpoint
+[    1.018080] kernel: pci 0000:03:00.0: BAR 0 [mem 0xa0800000-0xa0807fff 64bit]
+[    1.018247] kernel: pci 0000:03:00.0: BAR 2 [mem 0xa0400000-0xa07fffff 64bit]
+[    1.018410] kernel: pci 0000:03:00.0: supports D1 D2
+[    1.018571] kernel: pci 0000:03:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+[    1.050664] kernel: pci 0000:03:00.0: Adding to iommu group 11
+[    4.495086] kernel: usbcore: registered new interface driver brcmfmac
+[    4.600540] kernel: brcmfmac: brcmf_fw_alloc_request: using brcm/brcmfmac43602-pcie for chip BCM43602/1
+[    4.603016] kernel: brcmfmac 0000:03:00.0: Direct firmware load for brcm/brcmfmac43602-pcie.Apple Inc.-MacBookPro11,4.bin failed with error -2
+[    4.614013] kernel: brcmfmac 0000:03:00.0: Direct firmware load for brcm/brcmfmac43602-pcie.txt failed with error -2
+[    4.619027] kernel: brcmfmac 0000:03:00.0: Direct firmware load for brcm/brcmfmac43602-pcie.clm_blob failed with error -2
+[    4.619402] kernel: brcmfmac 0000:03:00.0: Direct firmware load for brcm/brcmfmac43602-pcie.txcap_blob failed with error -2
+[    5.142060] kernel: brcmfmac: brcmf_c_process_clm_blob: no clm_blob available (err=-2), device may have limited channels available
+[    5.142136] kernel: brcmfmac: brcmf_c_process_txcap_blob: no txcap_blob available (err=-2)
+[    5.143014] kernel: brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43602/1 wl0: Nov 10 2015 06:38:10 version 7.35.177.61 (r598657) FWID 01-ea662a8c
+[    5.212017] kernel: brcmfmac 0000:03:00.0 wlp3s0: renamed from wlan0
+[   16.744191] kernel: DMAR: [DMA Read NO_PASID] Request device [03:00.0] fault addr 0xfff80000 [fault reason 0x06] PTE Read access is not set
+[   21.791043] kernel: ieee80211 phy0: brcmf_msgbuf_query_dcmd: Timeout on response for query command
+[   21.791425] kernel: ieee80211 phy0: brcmf_cfg80211_get_channel: chanspec failed (-5)
+[   23.839036] kernel: ieee80211 phy0: brcmf_msgbuf_query_dcmd: Timeout on response for query command
+[   23.839298] kernel: ieee80211 phy0: brcmf_cfg80211_get_tx_power: error (-5)
+[   25.887016] kernel: ieee80211 phy0: brcmf_msgbuf_query_dcmd: Timeout on response for query command
+[   25.887335] kernel: ieee80211 phy0: brcmf_vif_set_mgmt_ie: vndr ie set error : -5
+[   25.887526] kernel: ieee80211 phy0: brcmf_cfg80211_scan: scan error (-5)
+[   28.895981] kernel: ieee80211 phy0: brcmf_msgbuf_query_dcmd: Timeout on response for query command
+[   28.896904] kernel: ieee80211 phy0: brcmf_run_escan: error (-5)
+[   28.897690] kernel: ieee80211 phy0: brcmf_cfg80211_scan: scan error (-5)
+[   31.903550] kernel: ieee80211 phy0: brcmf_msgbuf_query_dcmd: Timeout on response for query command
+[   31.904462] kernel: ieee80211 phy0: brcmf_run_escan: error (-5)
+[   31.905235] kernel: ieee80211 phy0: brcmf_cfg80211_scan: scan error (-5)
+[   34.912160] kernel: ieee80211 phy0: brcmf_msgbuf_query_dcmd: Timeout on response for query command
+[   34.912997] kernel: ieee80211 phy0: brcmf_run_escan: error (-5)
+[   34.913768] kernel: ieee80211 phy0: brcmf_cfg80211_scan: scan error (-5)
+[   37.923644] kernel: ieee80211 phy0: brcmf_msgbuf_query_dcmd: Timeout on response for query command
+[   37.924656] kernel: ieee80211 phy0: brcmf_run_escan: error (-5)
+[   37.925425] kernel: ieee80211 phy0: brcmf_cfg80211_scan: scan error (-5)
+[   40.927906] kernel: ieee80211 phy0: brcmf_msgbuf_query_dcmd: Timeout on response for query command
+[   40.928808] kernel: ieee80211 phy0: brcmf_run_escan: error (-5)

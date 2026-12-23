@@ -1,0 +1,13 @@
+#!/bin/sh
+# Raise the minimum fan speed. The SMC stays in automatic control and can always go faster.
+# Usage: hackintosh-fan auto|medium|high|max
+d=/sys/devices/platform/applesmc.768
+case "$1" in
+    auto)   l=2160; r=2000 ;;   # factory minimums
+    medium) l=3500; r=3300 ;;
+    high)   l=4800; r=4500 ;;
+    max)    l=6156; r=5700 ;;
+    *) echo "usage: $0 auto|medium|high|max" >&2; exit 2 ;;
+esac
+echo "$l" > $d/fan1_min
+echo "$r" > $d/fan2_min

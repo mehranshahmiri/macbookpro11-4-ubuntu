@@ -1,0 +1,22 @@
+#panel.macpanel { height: 28px; font-size: 10pt; }
+#panel.macpanel .panel-button { font-weight: normal; }
+#panel.macpanel .macpanel-app { font-weight: bold; }
+.spotlight { background-color: rgba(36,36,38,0.96); border: 1px solid rgba(255,255,255,0.18); border-radius: 14px; padding: 10px; spacing: 6px; box-shadow: 0 12px 40px rgba(0,0,0,0.5); }
+.spotlight-entry { font-size: 18pt; color: white; background-color: transparent; border: none; box-shadow: none; padding: 6px 8px; }
+.spotlight-row { padding: 6px 10px; border-radius: 8px; color: white; }
+.spotlight-row StBoxLayout { spacing: 12px; }
+.spotlight-row:selected, .spotlight-row:hover { background-color: #0a64d8; }
+.macpanel-menu .popup-menu-content { padding: 5px; border-radius: 8px; background-color: rgba(40,40,44,0.96); border: 1px solid rgba(255,255,255,0.16); min-width: 230px; }
+.macpanel-menu .popup-menu-item { color: #ffffff; padding: 3px 10px; margin: 0; border-radius: 5px; spacing: 0; font-size: 10.5pt; }
+.macpanel-menu .popup-menu-item:hover, .macpanel-menu .popup-menu-item:focus, .macpanel-menu .popup-menu-item.selected { background-color: #0a64d8; color: #ffffff; }
+.macpanel-menu .popup-menu-ornament { width: 0; }
+.macpanel-menu .popup-separator-menu-item { padding: 0 10px; margin: 0; }
+.macpanel-menu .popup-separator-menu-item-separator { margin: 5px 0; height: 1px; background-color: rgba(255,255,255,0.16); }
+/* sit flush with the left edge of the panel button, like macOS */
+.macpanel-menu { -arrow-rise: 0px; -boxpointer-gap: 0px; }
+.macpanel-menu .popup-menu-content { margin: 0; }
+/* breathing room between dock icons and the running dot */
+#dashtodockContainer #dash .dash-background { padding-bottom: 5px; }
+#dashtodockContainer #dash .app-grid-running-dot { width: 4px; height: 4px; offset-y: 4px !important; }
+#panel.macpanel .macpanel-apple { icon-size: 20px; }
+#panel.macpanel, #panel.macpanel:overview { background-color: rgba(24,24,30,0.28); }

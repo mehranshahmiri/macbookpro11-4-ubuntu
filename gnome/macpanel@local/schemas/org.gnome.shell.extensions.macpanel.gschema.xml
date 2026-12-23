@@ -1,0 +1,5 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.macpanel" path="/org/gnome/shell/extensions/macpanel/">
+    <key name="spotlight" type="as"><default>['&lt;Super&gt;space']</default></key>
+  </schema>
+</schemalist>
