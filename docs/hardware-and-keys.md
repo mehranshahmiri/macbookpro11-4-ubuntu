@@ -13,4 +13,4 @@ The FaceTime HD camera needs the community [facetimehd](https://github.com/patja
 ## Mac-style keyboard
 Uses [keyd](https://github.com/rvaiya/keyd). `system/keyd.conf` goes to `/etc/keyd/default.conf`. Command acts as Ctrl, with Mac exceptions: Cmd+Space, Cmd+Tab, Cmd+Q, Cmd+arrows, Option+arrows, screenshots, F3 and F4.
 
-It applies to every keyboard. Emergency stop: hold Backspace+Escape+Enter. F3, F4, Option/Cmd+Backspace and the pinch gestures are configured but I have not yet tested them by hand.
+It applies to every keyboard. Emergency stop: hold Backspace+Escape+Enter. The keyboard and all trackpad gestures work in daily use.
